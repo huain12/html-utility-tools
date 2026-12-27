@@ -27,10 +27,10 @@ jobs:
             cp -a extracted/. _site/
           else
             d=$(find extracted -maxdepth 4 -name index.html | head -n 1)
-            if [ -n "$d" ]; then cp -a "$(dirname "$d")/." _site/; else cp -a extracted/. _site/; fi
+                  if [ -n "$d" ]; then cp -a "$(dirname "$d")/." _site/; else cp -a extracted/. _site/; fi
           fi
-        cp -a google23948f65908bc3e6.html _site/  
-        ls -la _site
+              cp -a google23948f65908bc3e6.html _site/  
+                  ls -la _site
       - uses: actions/configure-pages@v5
         with:
           enablement: true
